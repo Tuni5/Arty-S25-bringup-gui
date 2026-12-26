@@ -6,7 +6,7 @@ The FPGA answers queries from the PC. The GUI shows switches, buttons, LEDs, all
 
 Status, 8 Dec 2026: the first version runs on the board (clean Vivado build, sensor answers, A0 checked). Gyro, cube and the rainbow sliders are newer: simulated in GHDL and tested against the board model, not on the board yet.
 
-**Built and measured by [Tony Frank](https://tonyfrank.com).** I design, bring up and measure FPGA and memory boards. Got one that doesn't behave? hello@tonyfrank.com
+**Built and measured by [Tony Frank](https://tonyfrank.com).** I design, bring up and measure FPGA and memory boards. Got one that doesn't behave? [Write to me](https://tonyfrank.com/#contact).
 
 ## MPU6050 wiring (optional)
 
